@@ -9,24 +9,24 @@ POST http://localhost:3000/api/events
 Content-Type: application/json
 
 {
-    "title": "event1",
-    "description": "event1 desc",
+    "title": "Utilising Repository Patterns in Typescript",
+    "description": "Repository Patterns",
     "date": "2025-10-30",
     "location": "Nairobi, Kenya",
     "maxAttendees": "100"
 }
 
-### GET Event Details
-GET http://localhost:3000/api/events/ba739167-6b64-46b5-b6d7-81f45a158fce
+### GET Event Details with Attendees
+GET http://localhost:3000/api/events/1b5edb90-f4d2-4d89-8c52-dd1d93cd7f5f
 
 
 ### POST Register Attendee
-POST http://localhost:3000/api/events/ba739167-6b64-46b5-b6d7-81f45a158fce/attendees
+POST http://localhost:3000/api/events/1b5edb90-f4d2-4d89-8c52-dd1d93cd7f5f/attendees
 Content-Type: application/json
 
 {
-    "username": "Ngush Savio",
-    "email": "ngush@gmail.com"
+    "username": "mt0 Dev",
+    "email": "hi@mt0.dev"
 }
 
 ### 
