@@ -1,0 +1,32 @@
+### GET
+GET http://localhost:3000/healthz
+
+### GET Events
+GET http://localhost:3000/api/events
+
+### POST Events
+POST http://localhost:3000/api/events
+Content-Type: application/json
+
+{
+    "title": "event1",
+    "description": "event1 desc",
+    "date": "2025-10-30",
+    "location": "Nairobi, Kenya",
+    "maxAttendees": "100"
+}
+
+### GET Event Details
+GET http://localhost:3000/api/events/ba739167-6b64-46b5-b6d7-81f45a158fce
+
+
+### POST Register Attendee
+POST http://localhost:3000/api/events/ba739167-6b64-46b5-b6d7-81f45a158fce/attendees
+Content-Type: application/json
+
+{
+    "username": "Ngush Savio",
+    "email": "ngush@gmail.com"
+}
+
+### 
